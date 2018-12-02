@@ -1,2 +1,1 @@
-AcellCMS has been created by Wesz.
-Powered by wow. - © 2018
+AcellCMS has been created by WeszDEV. - © 2018
